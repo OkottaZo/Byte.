@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#13090e">
+  <meta name="description" content="BYTE is a connection performance interface. Its measurement engine is still in development.">
+  <title>BYTE — Connection Lab</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="BYTE home">
+      <span class="brand-emblem" aria-hidden="true"></span><span class="brand-name">BYTE<span class="brand-period">.</span></span>
+    </a>
+    <div class="status-chip" aria-label="Measurement engine unavailable"><span class="status-dot"></span><span>ENGINE OFFLINE</span></div>
+  </header>
+  <main id="main" class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow"><span class="eyebrow-line"></span> CONNECTION LAB <span class="eyebrow-line"></span></p>
+      <h1 id="page-title">Your connection,<br><em>in focus.</em></h1>
+      <p class="intro-copy">A clearer view of your internet performance.<br class="desktop-break"> Measurement tools are being built here.</p>
+    </section>
+    <section class="test-panel" aria-labelledby="panel-title">
+      <div class="panel-heading"><div><p class="section-kicker">LIVE DIAGNOSTICS</p><h2 id="panel-title">Connection overview</h2></div><span class="engine-badge"><span></span> NOT CONNECTED</span></div>
+      <div class="metrics" aria-label="Connection measurements unavailable">
+        <article class="metric"><div class="metric-title"><span class="metric-icon down" aria-hidden="true">↓</span><span>DOWNLOAD</span></div><p class="metric-value" id="download">--</p><span class="metric-unit">Mbps</span></article>
+        <article class="metric"><div class="metric-title"><span class="metric-icon up" aria-hidden="true">↑</span><span>UPLOAD</span></div><p class="metric-value" id="upload">--</p><span class="metric-unit">Mbps</span></article>
+        <article class="metric"><div class="metric-title"><span class="metric-icon latency" aria-hidden="true">◷</span><span>LATENCY</span></div><p class="metric-value" id="latency">--</p><span class="metric-unit">ms</span></article>
+      </div>
+      <div class="instrument-area">
+        <div class="gauge" role="img" aria-label="Measurement gauge idle. No readings available.">
+          <svg class="gauge-art" viewBox="0 0 240 240" aria-hidden="true"><circle class="gauge-track" cx="120" cy="120" r="102"/><circle class="gauge-inner" cx="120" cy="120" r="82"/><path class="gauge-arc" d="M 48 191 A 102 102 0 0 1 48 49"/><path class="gauge-arc arc-right" d="M 192 49 A 102 102 0 0 1 192 191"/><path class="gauge-tick" d="M120 12v9M120 219v9M12 120h9M219 120h9"/></svg>
+          <div class="gauge-center"><span class="gauge-mark">B<span>.</span></span><span class="gauge-state">STANDBY</span><span class="gauge-caption">AWAITING ENGINE</span></div>
+        </div>
+        <button class="start-button" id="start-test" type="button" disabled aria-describedby="status">Start test <span aria-hidden="true">→</span></button>
+        <p id="status" class="status-message" role="status">Measurement engine not connected.</p>
+      </div>
+      <div class="panel-foot"><span class="foot-mark" aria-hidden="true">✳</span><span>No measurements are being collected.</span><span class="foot-rule"></span><span>JITTER <b>--</b></span><span>PACKET LOSS <b>--</b></span></div>
+    </section>
+    <section class="notes" aria-label="About BYTE">
+      <article><span class="note-number">01 / INTENT</span><h2>Built for clarity.</h2><p>Understand the signals that describe your connection, with each reading surfaced plainly.</p></article>
+      <article><span class="note-number">02 / METHOD</span><h2>Open by design.</h2><p>The measurement layer will stay separate from the interface, ready for a transparent implementation.</p></article>
+      <article><span class="note-number">03 / STATUS</span><h2>Work in progress.</h2><p>The front end is ready to connect. Download, upload and latency readings are not available yet.</p></article>
+    </section>
+  </main>
+  <footer class="footer"><span class="footer-brand">BYTE<span>.</span></span><span>CONNECTION LAB <i>·</i> ENGINE IN DEVELOPMENT</span><span>© 2026 BYTE</span></footer>
+</body>
+</html>
