@@ -53,6 +53,3 @@ npm.cmd run dev
 
 The engine is deliberately absent. The static server is a small local development server, not a production deployment system. It has no TLS, authentication, rate limiting, logging policy, or operational monitoring. CSP and other headers reduce some browser attack surface but do not establish that the application is secure. Only GET and HEAD are supported; static paths are allowlisted by route or constrained to recognized image formats within `public/assets/`. No remote scripts, CDNs, APIs, or image resources are requested.
 
-## Engine location
-
-Start with the future client/server boundaries and endpoint/data contract in [`NETWORK_ENGINE_SPEC.md`](NETWORK_ENGINE_SPEC.md). Keep measurement code in its own module and have `public/app.js` render validated results and status events; do not place transfer or calculation logic in presentation code.
